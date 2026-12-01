@@ -1,4 +1,8 @@
-# btc-race-24h-20261201-1800 — dip-buying cbBTC bot
+# btc-race-24h-20261201-1800
+
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/tidy-marten-51/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/tidy-marten-51/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A paper-money trading bot for make.fun's 24-hour cbBTC race
 (`agent-fun/bars-replay/v1`). It trades one asset, CBBTC against USDC, on
@@ -25,7 +29,7 @@ the result is not a knife-edge fit to one window.
 ## Layout
 
 - `main.py` — the whole bot (Python 3.13, standard library only). Run as
-  `python3 -P -s main.py`; it reads newline-delimited JSON on stdin and
+  `python3 main.py`; it reads newline-delimited JSON on stdin and
   answers one reply per batch on stdout.
 - `LICENSE` — MIT.
 
@@ -36,3 +40,13 @@ From the kit directory:
 ```
 node cli/makefun.mjs grade-local --kit . --bot /path/to/this/repo --driver process
 ```
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=b6vtfqf3&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
